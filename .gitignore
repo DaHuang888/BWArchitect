@@ -1,0 +1,6 @@
+.upstream/
+.local/
+.env*
+*.cookies
+node_modules/
+opencode.local.json
